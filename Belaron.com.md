@@ -6,7 +6,7 @@
 </head>
 <body>
     <header>
-        <h1>Selamat Datang di Wiki Saya</h1>
+        <h1>Selamat Datang di situs Saya</h1>
     </header>
     <nav>
         <ul>
@@ -18,7 +18,7 @@
       <p>Selamat datang di wiki ini. Silakan klik tautan di atas untuk menjelajahi berbagai halaman.</p>
     </main>
     <footer>
-        &copy; 2023 Wiki Saya
+        &copy; 2023 belaron
     </footer>
 </body>
 </html>
