@@ -15,8 +15,7 @@
         </ul>
     </nav>
     <main>
-        <h2>Halaman Utama</h2>
-        <p>Selamat datang di wiki ini. Silakan klik tautan di atas untuk menjelajahi berbagai halaman.</p>
+      <p>Selamat datang di wiki ini. Silakan klik tautan di atas untuk menjelajahi berbagai halaman.</p>
     </main>
     <footer>
         &copy; 2023 Wiki Saya
